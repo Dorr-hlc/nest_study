@@ -1,0 +1,21 @@
+{
+  "name": "01-node-basics",
+  "version": "1.0.0",
+  "description": "第 1 周 Node.js 基础练习项目",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "env": "node env-demo.js",
+    "env:file": "node --env-file=.env env-demo.js",
+    "env:dev": "set NODE_ENV=development&& node env-demo.js",
+    "env:prod": "set NODE_ENV=production&& node env-demo.js",
+    "fs": "node fs-demo.js",
+    "module": "node module-demo.js"
+  },
+  "keywords": [
+    "nodejs",
+    "learning"
+  ],
+  "author": "",
+  "license": "MIT"
+}

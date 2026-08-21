@@ -1,0 +1,70 @@
+# Dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# Build output and framework caches
+dist/
+build/
+out/
+.nest/
+.next/
+.nuxt/
+.cache/
+
+# Test and coverage output
+coverage/
+.nyc_output/
+
+# Logs and runtime data
+*.log
+logs/
+*.pid
+*.pid.lock
+*.seed
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
+
+# Environment files (keep committed examples/templates)
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Prisma generated artifacts and local databases
+**/generated/prisma/
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# Temporary files
+.temp/
+.tmp/
+tmp/
+temp/
+
+# IDE and editor files
+.idea/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Package manager and tool caches
+.eslintcache
+.stylelintcache
+.parcel-cache/
+.turbo/
+.vercel/
+
+# TypeScript build metadata
+*.tsbuildinfo
+

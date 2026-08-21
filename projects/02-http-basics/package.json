@@ -1,0 +1,12 @@
+{
+  "name": "02-http-basics",
+  "version": "1.0.0",
+  "description": "第 2 周 HTTP 基础练习项目",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "file": "node fs-async-demo.js"
+    ,"loop": "node event-loop-demo.js"
+  },
+  "license": "MIT"
+}
